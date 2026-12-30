@@ -13,3 +13,7 @@ Rules for everyone (humans and agents) working in this repository:
   80% on every modified file. Measure with `make coverage` (per-file table,
   fails below 80% overall) and add tests for any modified file that falls
   below the threshold.
+- **Pin every dependency for reproducible builds.** All packages must be
+  pinned, whether through a lockfile or by referencing an immutable version
+  (e.g. a commit SHA). This applies to code dependencies, tooling, and
+  CI/CD workflow actions alike, so that every build and run is reproducible.
